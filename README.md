@@ -48,7 +48,7 @@ XboxVibe/
 ├── PRESETS.md                     описание режимов
 ├── XboxVibe.csproj                файл проекта (.NET 8, WPF)
 └── XboxVibe.slnx                  решение Visual Studio
-```
+└── так по-madk1d @Snoopmusicbot.mp3По приколу      
 
 ## Лицензия
 
